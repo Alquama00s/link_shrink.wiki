@@ -2,5 +2,5 @@
 - [Roadmap](./roadmap)
 - [Requirements](./requirements) 
 - Design
-    - [URL Generators](./UrlGenerators)
-    - [Expiry System](./ExpirySystem)
+    - [URL Generators](./Url%20Generators.md)
+    - [Expiry System](./Expiry%20System.md)
