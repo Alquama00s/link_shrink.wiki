@@ -1,5 +1,6 @@
-**Thank you for visiting wiki!**
+**Thank you for visiting the wiki!**
 
-If you have any suggestions or questions, feel free to reach out to us.
+If you have any suggestions or questions, feel free to reach out to.
 
-[Back to Home](https://github.com/Alquama00s/link_shrink)
+- [Back](../)
+- [Back to Project](https://github.com/Alquama00s/link_shrink)
