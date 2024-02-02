@@ -1,3 +1,6 @@
 - [Home](./Home)
 - [Roadmap](./roadmap)
-- [Design](./design)
+- [Requirements](./requirements) 
+- [Design](./design/design)
+    - [URL Generators](./design/UrlGenerators)
+    - [Expiry System](./design/ExpirySystem)
