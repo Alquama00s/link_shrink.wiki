@@ -1,5 +1,4 @@
-
-# Url Generators
+# Radix Generator
 The prime url generator implemented is ```RadixGeneraor``` this converts the decimal number to a given base using a pre-defined
 ```CHARACTER_SET```. 
 
