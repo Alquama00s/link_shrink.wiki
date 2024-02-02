@@ -1,3 +1,3 @@
-- [Home](./Home.md)
-- [Roadmap](./roadmap.md)
-- [Design](./design.md)
+- [Home](./Home)
+- [Roadmap](./roadmap)
+- [Design](./design)
